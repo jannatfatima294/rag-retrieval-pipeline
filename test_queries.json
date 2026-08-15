@@ -1,0 +1,42 @@
+[
+    {
+        "question": "How many vacation days do employees get?",
+        "expected_document": "LeavePolicy.pdf"
+    },
+    {
+        "question": "Can I work from home?",
+        "expected_document": "RemoteWorkPolicy.pdf"
+    },
+    {
+        "question": "Do employees receive health insurance?",
+        "expected_document": "BenefitsPolicy.pdf"
+    },
+    {
+        "question": "How many sick leave days are employees allowed?",
+        "expected_document": "LeavePolicy.pdf"
+    },
+    {
+        "question": "Can employees accept expensive gifts?",
+        "expected_document": "CodeofConduct.pdf"
+    },
+    {
+        "question": "Is multi-factor authentication required?",
+        "expected_document": "ITSecurityPolicy.pdf"
+    },
+    {
+        "question": "How much is the wellness allowance?",
+        "expected_document": "BenefitsPolicy.pdf"
+    },
+    {
+        "question": "How long is maternity leave?",
+        "expected_document": "LeavePolicy.pdf"
+    },
+    {
+        "question": "What is the hotel booking limit?",
+        "expected_document": "TravelPolicy.pdf"
+    },
+    {
+        "question": "How often are performance reviews conducted?",
+        "expected_document": "PerformanceReviewPolicy.pdf"
+    }
+]
